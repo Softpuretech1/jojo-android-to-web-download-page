@@ -1,0 +1,146 @@
+/* Main container styles */
+.download-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card styles */
+.download-card {
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease;
+}
+
+.download-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Logo container */
+.logo-container {
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(135deg, #ff3366 0%, #ff99cc 100%);
+}
+
+.app-logo {
+  width: 120px;
+  height: 120px;
+  filter: drop-shadow(0 5px 10px rgba(0, 0, 0, 0.2));
+  transition: transform 0.3s ease;
+}
+
+.app-logo:hover {
+  transform: scale(1.05);
+}
+
+/* Content area */
+.content {
+  padding: 30px;
+  text-align: center;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 28px;
+}
+
+p {
+  color: #666;
+  margin-bottom: 30px;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+/* Download button */
+.download-button {
+  background: linear-gradient(135deg, #ff3366 0%, #ff6699 100%);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 15px 30px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(255, 51, 102, 0.4);
+  margin-bottom: 30px;
+}
+
+.download-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(255, 51, 102, 0.6);
+}
+
+.download-button:active {
+  transform: translateY(0);
+}
+
+.download-icon {
+  margin-right: 10px;
+  font-size: 20px;
+}
+
+/* Instructions */
+.instructions {
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: left;
+}
+
+.instructions h3 {
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.instructions ol {
+  margin-left: 20px;
+  color: #555;
+}
+
+.instructions li {
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+/* Responsive styles */
+@media (max-width: 600px) {
+  .download-card {
+    max-width: 100%;
+  }
+  
+  .app-logo {
+    width: 100px;
+    height: 100px;
+  }
+  
+  h1 {
+    font-size: 24px;
+  }
+  
+  .download-button {
+    padding: 12px 25px;
+    font-size: 16px;
+  }
+  
+  .instructions {
+    padding: 15px;
+  }
+}
